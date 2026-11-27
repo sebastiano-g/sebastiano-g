@@ -1,6 +1,6 @@
 <!-- Banner / Title -->
 <h1 align="center">👋 Hi, I'm <strong>Sebastiano Giacomini</strong></h1>
-<h3 align="center">Digital Humanities Research Software Engineer</h3>
+<h3 align="center">Full-stack Developer @ <a href="https://www.digitalpaths.it/" target="_blank">Digital Paths</a></h3>
 <p align="center">Research Fellow @ University of Bologna – Digital Humanities and Digital Knowledge</p>
 
 ---
